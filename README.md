@@ -23,4 +23,5 @@ Python, scikit-learn, TensorFlow, OpenCV, FastAPI, Streamlit, React, Git
 
 **Find me**
 
+- LinkedIn: https://www.linkedin.com/in/mazen-mohamed-b42424379
 - Website: https://velqora-b1r.pages.dev/
