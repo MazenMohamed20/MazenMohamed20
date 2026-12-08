@@ -1,27 +1,45 @@
-# Mazen Mohamed Fayez
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MazenMohamed20/MazenMohamed20/main/assets/1-profile-banner.png" alt="Mazen Mohamed Fayez - machine learning and AI agents, built in Python" width="100%">
+</p>
 
-Computer science graduate (AI/ML), Cairo. I build machine learning models and small AI products, mostly in Python.
+I build machine learning models and small AI products, mostly in Python. Computer science graduate (AI/ML), based in Cairo. I run VELQORA, where I build AI agents for businesses and teach AI and ML on YouTube.
 
-**What I'm working on**
+**Open to AI/ML engineering roles and internships.**
 
-- VELQORA, AI agents and AI education: https://velqora-b1r.pages.dev/
-- Akama, an Arabic prayer-times and Quran app that works offline: https://akama-app.surge.sh/
+## What I'm working on
 
-**Selected work**
+**[VELQORA](https://velqora-b1r.pages.dev/)** - AI agents for business, plus AI education on [VELQORA Lab](https://youtube.com/@velqoralab-x9d). I write the systems and the teaching material.
 
-| Project | What it does |
-| --- | --- |
-| [FraudShield-AI](https://github.com/MazenMohamed20/FraudShield-AI) | Credit-card fraud detection with Random Forest and SMOTE, plus a Streamlit dashboard |
-| [JobFit-AI](https://github.com/MazenMohamed20/JobFit-AI-Resume-Recommendation-System) | Resume analysis and job matching with TF-IDF and cosine similarity |
-| [CuraMind](https://github.com/MazenMohamed20/Cura_Mind_Model) | Health and nutrition assistant API in Arabic and English |
-| [Gesture-Controlled Quran Player](https://github.com/MazenMohamed20/Gesture-Controlled-Quran-Player) | Quran player controlled by hand gestures with OpenCV and MediaPipe |
-| [Sentiment Analysis](https://github.com/MazenMohamed20/Sentiment-Analysis-imdb) | IMDB review classifier, about 90% accuracy |
+**[Akama](https://akama-app.surge.sh/)** - Arabic prayer times, Quran, adhkar and wird in one offline-first web app.
 
-**Tools I work with**
+## Selected work
 
-Python, scikit-learn, TensorFlow, OpenCV, FastAPI, Streamlit, React, Git
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[FraudShield-AI](https://github.com/MazenMohamed20/FraudShield-AI)** | Credit-card fraud detection with Random Forest and SMOTE, with a Streamlit dashboard | scikit-learn, Streamlit |
+| **[JobFit-AI](https://github.com/MazenMohamed20/JobFit-AI-Resume-Recommendation-System)** | Ranks job postings against a resume with TF-IDF and cosine similarity | NLP, Streamlit |
+| **[Gesture-Controlled Quran Player](https://github.com/MazenMohamed20/Gesture-Controlled-Quran-Player)** | Play, pause and change surah with hand gestures | OpenCV, MediaPipe |
+| **[CuraMind](https://github.com/MazenMohamed20/Cura_Mind_Model)** | Health and nutrition Q&A API in Arabic and English, local model and Gemini versions | aiohttp, llama.cpp |
+| **[Sentiment Analysis](https://github.com/MazenMohamed20/Sentiment-Analysis-imdb)** | IMDB review classifier at about 90% accuracy on 50,000 reviews | scikit-learn |
+| **[Customer Segmentation](https://github.com/MazenMohamed20/-Syntecxhub_Customer_Segmentation)** | K-Means customer segments with the elbow method and cluster profiles | pandas, scikit-learn |
 
-**Find me**
+## Toolbox
 
-- LinkedIn: https://www.linkedin.com/in/mazen-mohamed-b42424379
-- Website: https://velqora-b1r.pages.dev/
+<p>
+  <img src="https://img.shields.io/badge/Python-7F4FEA?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/scikit--learn-7F4FEA?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/TensorFlow-7F4FEA?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/OpenCV-7F4FEA?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
+  <img src="https://img.shields.io/badge/FastAPI-7F4FEA?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Streamlit-7F4FEA?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/React-7F4FEA?style=flat-square&logo=react&logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/Git-7F4FEA?style=flat-square&logo=git&logoColor=white" alt="Git">
+</p>
+
+## Find me
+
+- Website: [velqora-b1r.pages.dev](https://velqora-b1r.pages.dev/)
+- LinkedIn: [in/mazen-mohamed-b42424379](https://www.linkedin.com/in/mazen-mohamed-b42424379)
+- YouTube: [VELQORA Lab](https://youtube.com/@velqoralab-x9d)
+- LeetCode: [Mazen_Mohamed222](https://leetcode.com/u/Mazen_Mohamed222/)
+- Email: [mazenmohamedfayez123@gmail.com](mailto:mazenmohamedfayez123@gmail.com)
