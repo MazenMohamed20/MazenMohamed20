@@ -2,13 +2,15 @@
   <img src="https://raw.githubusercontent.com/MazenMohamed20/MazenMohamed20/main/assets/1-profile-banner.png" alt="Mazen Mohamed Fayez - machine learning and AI agents, built in Python" width="100%">
 </p>
 
-I build machine learning models and small AI products, mostly in Python. Computer science graduate (AI/ML), based in Cairo. I run VELQORA, where I build AI agents for businesses and teach AI and ML on YouTube.
+I build machine learning models and small AI products, mostly in Python. Computer science graduate (AI/ML), based in Cairo.
 
 **Open to AI/ML engineering roles and internships.**
 
 ## What I'm working on
 
-**[VELQORA](https://velqora-b1r.pages.dev/)** - AI agents for business, plus AI education on [VELQORA Lab](https://youtube.com/@velqoralab-x9d). I write the systems and the teaching material.
+**[FraudShield-AI](https://github.com/MazenMohamed20/FraudShield-AI)** - credit-card fraud detection with Random Forest and SMOTE, served in a Streamlit dashboard that scores uploaded transaction batches.
+
+**[JobFit-AI](https://github.com/MazenMohamed20/JobFit-AI-Resume-Recommendation-System)** - ranks job postings against a resume with TF-IDF and cosine similarity.
 
 **[Akama](https://akama-app.surge.sh/)** - Arabic prayer times, Quran, adhkar and wird in one offline-first web app.
 
@@ -38,8 +40,8 @@ I build machine learning models and small AI products, mostly in Python. Compute
 
 ## Find me
 
-- Website: [velqora-b1r.pages.dev](https://velqora-b1r.pages.dev/)
 - LinkedIn: [in/mazen-mohamed-b42424379](https://www.linkedin.com/in/mazen-mohamed-b42424379)
 - YouTube: [VELQORA Lab](https://youtube.com/@velqoralab-x9d)
 - LeetCode: [Mazen_Mohamed222](https://leetcode.com/u/Mazen_Mohamed222/)
 - Email: [mazenmohamedfayez123@gmail.com](mailto:mazenmohamedfayez123@gmail.com)
+- VELQORA, my company: [velqora-b1r.pages.dev](https://velqora-b1r.pages.dev/)
