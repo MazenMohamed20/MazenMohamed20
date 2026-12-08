@@ -4,13 +4,13 @@
   </a>
 </p>
 
-Founder of [VELQORA](https://velqora-b1r.pages.dev/), where I build AI agents for businesses and teach AI and machine learning. I write the models and the products myself, mostly in Python. Computer science graduate (AI/ML), based in Cairo.
+Founder of [VELQORA](https://velqora-b1r.pages.dev/), where I build AI agents and business automation, and teach AI and machine learning. I write the models and the products myself, mostly in Python. B.Sc. Computer Science (AI/ML), Thebes Academy, Cairo, graduated 2026.
 
-**Open to AI/ML engineering roles and internships.**
+**Open to AI/ML engineering roles and internships in Cairo, Giza, or remote.**
 
 ## What I'm working on
 
-**[VELQORA](https://velqora-b1r.pages.dev/)** - AI agents for business, plus AI education on [VELQORA Lab](https://youtube.com/@velqoralab-x9d). I write the systems and the teaching material.
+**[VELQORA](https://velqora-b1r.pages.dev/)** - AI agents and business automation, plus AI education on [VELQORA Lab](https://youtube.com/@velqoralab-x9d). I write the systems and the teaching material.
 
 **[Akama](https://akama-app.surge.sh/)** - Arabic prayer times, Quran, adhkar and wird in one offline-first web app, live at [akama-app.surge.sh](https://akama-app.surge.sh/).
 
