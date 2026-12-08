@@ -14,10 +14,6 @@ Founder of [VELQORA](https://velqora-b1r.pages.dev/), where I build AI agents an
 
 **[Akama](https://akama-app.surge.sh/)** - Arabic prayer times, Quran, adhkar and wird in one offline-first web app, live at [akama-app.surge.sh](https://akama-app.surge.sh/).
 
-**[FraudShield-AI](https://github.com/MazenMohamed20/FraudShield-AI)** - credit-card fraud detection with Random Forest and SMOTE, served in a Streamlit dashboard that scores uploaded transaction batches.
-
-**[JobFit-AI](https://github.com/MazenMohamed20/JobFit-AI-Resume-Recommendation-System)** - ranks job postings against a resume with TF-IDF and cosine similarity.
-
 ## Selected work
 
 | Project | What it does | Built with |
