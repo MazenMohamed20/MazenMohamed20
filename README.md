@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MazenMohamed20/MazenMohamed20/main/assets/1-profile-banner.png" alt="Mazen Mohamed Fayez - machine learning and AI agents, built in Python" width="100%">
+  <img src="https://raw.githubusercontent.com/MazenMohamed20/MazenMohamed20/main/assets/18-profile-banner.png" alt="Mazen Mohamed Fayez - machine learning and AI agents, built in Python" width="100%">
 </p>
 
 I build machine learning models and small AI products, mostly in Python. Computer science graduate (AI/ML), based in Cairo.
@@ -45,3 +45,4 @@ I build machine learning models and small AI products, mostly in Python. Compute
 - LeetCode: [Mazen_Mohamed222](https://leetcode.com/u/Mazen_Mohamed222/)
 - Email: [mazenmohamedfayez123@gmail.com](mailto:mazenmohamedfayez123@gmail.com)
 - VELQORA, my company: [velqora-b1r.pages.dev](https://velqora-b1r.pages.dev/)
+
