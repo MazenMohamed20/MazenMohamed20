@@ -23,7 +23,7 @@ Founder of [VELQORA](https://velqora-b1r.pages.dev/), where I build AI agents an
 | **[Gesture-Controlled Quran Player](https://github.com/MazenMohamed20/Gesture-Controlled-Quran-Player)** | Play, pause and change surah with hand gestures | OpenCV, MediaPipe |
 | **[CuraMind](https://github.com/MazenMohamed20/Cura_Mind_Model)** | Health and nutrition Q&A API in Arabic and English, local model and Gemini versions | aiohttp, llama.cpp |
 | **[Sentiment Analysis](https://github.com/MazenMohamed20/Sentiment-Analysis-imdb)** | IMDB review classifier at about 90% accuracy on 50,000 reviews | scikit-learn |
-| **[Customer Segmentation](https://github.com/MazenMohamed20/-Syntecxhub_Customer_Segmentation)** | K-Means customer segments with the elbow method and cluster profiles | pandas, scikit-learn |
+| **[Customer Segmentation](https://github.com/MazenMohamed20/Syntecxhub_Customer_Segmentation)** | K-Means customer segments with the elbow method and cluster profiles | pandas, scikit-learn |
 
 ## Toolbox
 
@@ -45,3 +45,4 @@ Founder of [VELQORA](https://velqora-b1r.pages.dev/), where I build AI agents an
 - LeetCode: [Mazen_Mohamed222](https://leetcode.com/u/Mazen_Mohamed222/)
 - Email: [mazenmohamedfayez123@gmail.com](mailto:mazenmohamedfayez123@gmail.com)
 - My company: [VELQORA](https://velqora-b1r.pages.dev/)
+
