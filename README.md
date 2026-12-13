@@ -18,6 +18,8 @@ Founder of [VELQORA](https://velqora-b1r.pages.dev/), where I build AI agents an
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| **[DocuMind-AI](https://github.com/MazenMohamed20/DocuMind-AI)** | Document Q&A: upload a PDF or a photo of a page, ask a question, get an answer with the passage it came from | FastAPI, OCR, RAG |
+| **[AI-Exam-Grader](https://github.com/MazenMohamed20/AI-Exam-Grader)** | Arabic handwriting recognition with a TrOCR model, plus character and word error scoring | PyTorch, Transformers |
 | **[FraudShield-AI](https://github.com/MazenMohamed20/FraudShield-AI)** | Credit-card fraud detection with Random Forest and SMOTE, with a Streamlit dashboard | scikit-learn, Streamlit |
 | **[JobFit-AI](https://github.com/MazenMohamed20/JobFit-AI-Resume-Recommendation-System)** | Ranks job postings against a resume with TF-IDF and cosine similarity | NLP, Streamlit |
 | **[Gesture-Controlled Quran Player](https://github.com/MazenMohamed20/Gesture-Controlled-Quran-Player)** | Play, pause and change surah with hand gestures | OpenCV, MediaPipe |
@@ -35,6 +37,8 @@ Founder of [VELQORA](https://velqora-b1r.pages.dev/), where I build AI agents an
   <img src="https://img.shields.io/badge/FastAPI-7F4FEA?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
   <img src="https://img.shields.io/badge/Streamlit-7F4FEA?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
   <img src="https://img.shields.io/badge/React-7F4FEA?style=flat-square&logo=react&logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/PyTorch-7F4FEA?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/Docker-7F4FEA?style=flat-square&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/Git-7F4FEA?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
@@ -45,4 +49,5 @@ Founder of [VELQORA](https://velqora-b1r.pages.dev/), where I build AI agents an
 - LeetCode: [Mazen_Mohamed222](https://leetcode.com/u/Mazen_Mohamed222/)
 - Email: [mazenmohamedfayez123@gmail.com](mailto:mazenmohamedfayez123@gmail.com)
 - My company: [VELQORA](https://velqora-b1r.pages.dev/)
+
 
