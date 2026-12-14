@@ -20,6 +20,7 @@ Founder of [VELQORA](https://velqora-b1r.pages.dev/), where I build AI agents an
 | --- | --- | --- |
 | **[DocuMind-AI](https://github.com/MazenMohamed20/DocuMind-AI)** | Document Q&A: upload a PDF or a photo of a page, ask a question, get an answer with the passage it came from | FastAPI, OCR, RAG |
 | **[AI-Exam-Grader](https://github.com/MazenMohamed20/AI-Exam-Grader)** | Arabic handwriting recognition with a TrOCR model, plus character and word error scoring | PyTorch, Transformers |
+| **[Akama](https://github.com/MazenMohamed20/akama-app)** | Arabic prayer times, Quran, adhkar and wird in one offline-first web app that installs on the phone, plus a page scanner that opens the right mushaf page from a photo. Live at [akama-app.surge.sh](https://akama-app.surge.sh/), being prepared for Google Play | JavaScript, PWA, Tesseract.js |
 | **[FraudShield-AI](https://github.com/MazenMohamed20/FraudShield-AI)** | Credit-card fraud detection with Random Forest and SMOTE, with a Streamlit dashboard | scikit-learn, Streamlit |
 | **[JobFit-AI](https://github.com/MazenMohamed20/JobFit-AI-Resume-Recommendation-System)** | Ranks job postings against a resume with TF-IDF and cosine similarity | NLP, Streamlit |
 | **[Gesture-Controlled Quran Player](https://github.com/MazenMohamed20/Gesture-Controlled-Quran-Player)** | Play, pause and change surah with hand gestures | OpenCV, MediaPipe |
@@ -49,5 +50,6 @@ Founder of [VELQORA](https://velqora-b1r.pages.dev/), where I build AI agents an
 - LeetCode: [Mazen_Mohamed222](https://leetcode.com/u/Mazen_Mohamed222/)
 - Email: [mazenmohamedfayez123@gmail.com](mailto:mazenmohamedfayez123@gmail.com)
 - My company: [VELQORA](https://velqora-b1r.pages.dev/)
+
 
 
