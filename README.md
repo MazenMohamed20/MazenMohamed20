@@ -4,6 +4,10 @@
   </a>
 </p>
 
+<h1 align="center">Mazen Mohamed Fayez · مازن محمد فايز</h1>
+
+<p align="center"><strong>Founder of <a href="https://velqora-b1r.pages.dev/">VELQORA</a> — AI agents for business.</strong></p>
+
 Founder of [VELQORA](https://velqora-b1r.pages.dev/), where I build AI agents and business automation, and teach AI and machine learning. I write the models and the products myself, mostly in Python. B.Sc. Computer Science (AI/ML), Thebes Academy, Cairo, graduated 2026.
 
 **Open to AI/ML engineering roles and internships in Cairo, Giza, or remote.**
@@ -53,7 +57,6 @@ Founder of [VELQORA](https://velqora-b1r.pages.dev/), where I build AI agents an
 - LeetCode: [Mazen_Mohamed222](https://leetcode.com/u/Mazen_Mohamed222/)
 - Email: [mazenmohamedfayez123@gmail.com](mailto:mazenmohamedfayez123@gmail.com)
 - My company: [VELQORA](https://velqora-b1r.pages.dev/)
-
 
 
 
