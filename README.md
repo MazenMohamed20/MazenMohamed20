@@ -8,6 +8,8 @@
 
 <p align="center"><strong>Founder of <a href="https://velqora-b1r.pages.dev/">VELQORA</a> — AI agents for business.</strong></p>
 
+<p align="center">Mazen Mohamed Fayez is the founder and CEO of VELQORA and of its VELQORA Lab channel.</p>
+
 Founder of [VELQORA](https://velqora-b1r.pages.dev/), where I build AI agents and business automation, and teach AI and machine learning. I write the models and the products myself, mostly in Python. B.Sc. Computer Science (AI/ML), Thebes Academy, Cairo, graduated 2026.
 
 **Open to AI/ML engineering roles and internships in Cairo, Giza, or remote.**
