@@ -24,7 +24,8 @@ Founder of [VELQORA](https://velqora-b1r.pages.dev/), where I build AI agents an
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| **[VYRA](https://github.com/MazenMohamed20/VYRA)** | Control the mouse with hand gestures through the webcam, shipped as a Windows .exe with the hand model inside it. Built and smoke-tested in CI; not yet run on a physical webcam | PySide6, MediaPipe, OpenCV |
+| **[VYRA](https://github.com/MazenMohamed20/VYRA)** | Control the mouse with hand gestures through the webcam, shipped as a Windows .exe with the hand model inside it. Built and smoke-tested in CI, and run on a physical webcam on 20 December 2026; not yet tried on other machines or cameras | PySide6, MediaPipe, OpenCV |
+| **[SceneVision-AI](https://github.com/MazenMohamed20/SceneVision-AI)** | Scene classification over six classes with an EfficientNet-B0 trained by transfer learning, served in a Streamlit app; 88.37% on the test set, with tests and CI | PyTorch, Streamlit |
 | **[Virtual Try-On](https://github.com/MazenMohamed20/Virtual-Try-On-AI)** | Try a garment on a photo of a person, with a score for how much of the person the model left untouched. Built and tested; the model itself has not run on a GPU yet | FastAPI, FASHN VTON, PyTorch |
 | **[DocuMind-AI](https://github.com/MazenMohamed20/DocuMind-AI)** | Document Q&A: upload a PDF or a photo of a page, ask a question, get an answer with the passage it came from | FastAPI, OCR, RAG |
 | **[AI-Exam-Grader](https://github.com/MazenMohamed20/AI-Exam-Grader)** | Arabic handwriting recognition with a TrOCR model, plus character and word error scoring | PyTorch, Transformers |
